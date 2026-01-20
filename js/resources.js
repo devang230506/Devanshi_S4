@@ -3,15 +3,21 @@ $(document).ready(function () {
     const filterBtns = $('.filter-btn');
     let resourcesData = [];
 
-    // Fetch JSON
-    $.getJSON('../data/resources.json')
-        .done(function (data) {
-            resourcesData = data;
-            renderResources(resourcesData);
-        })
-        .fail(function () {
-            tableBody.html('<tr><td colspan="5" class="text-center text-danger py-4">Failed to load resources.</td></tr>');
-        });
+    // Check Context
+    const context = typeof getContext === 'function' ? getContext() : null;
+
+    if (!context) {
+        tableBody.html('<tr><td colspan="5" class="text-center text-muted py-4">Please select a College from the Home page.</td></tr>');
+        return;
+    }
+
+    if (typeof CAMPUS_DATA !== 'undefined' && CAMPUS_DATA[context.collegeId] && CAMPUS_DATA[context.collegeId].fields[context.fieldId]) {
+        $('.section-title').text(`Digital Resources - ${context.collegeName}`);
+        resourcesData = CAMPUS_DATA[context.collegeId].fields[context.fieldId].resources || [];
+        renderResources(resourcesData);
+    } else {
+        tableBody.html('<tr><td colspan="5" class="text-center text-danger py-4">Failed to load resources.</td></tr>');
+    }
 
     function renderResources(items) {
         tableBody.empty();
@@ -44,6 +50,8 @@ $(document).ready(function () {
         $(this).addClass('active');
 
         const category = $(this).data('category');
+
+        if (!resourcesData) return;
 
         if (category === 'all') {
             renderResources(resourcesData);

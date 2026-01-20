@@ -3,16 +3,30 @@ $(document).ready(function () {
     const searchInput = $('#dept-search');
     let departmentsData = [];
 
-    // Fetch JSON data using jQuery
-    $.getJSON('../data/departments.json')
-        .done(function (data) {
-            departmentsData = data;
-            renderDepartments(departmentsData);
-        })
-        .fail(function (jqxhr, textStatus, error) {
-            console.error("Request Failed: " + textStatus + ", " + error);
-            container.html('<div class="col-12 text-center text-danger">Failed to load departments data.</div>');
-        });
+    // Check Context
+    const context = typeof getContext === 'function' ? getContext() : null;
+
+    if (!context) {
+        container.html(`
+            <div class="col-12 text-center py-5">
+                <i class="fas fa-university fa-4x text-muted mb-3"></i>
+                <h4 class="text-muted">Please select a College and Field from the Home page.</h4>
+                <a href="../index.html" class="btn btn-primary mt-2">Go Home</a>
+            </div>
+        `);
+        return;
+    }
+
+    // Load Data from Global Store
+    if (typeof CAMPUS_DATA !== 'undefined' && CAMPUS_DATA[context.collegeId] && CAMPUS_DATA[context.collegeId].fields[context.fieldId]) {
+        // Update Title/Header to show context (Optional but good UX)
+        $('.section-title').text(`Our Departments - ${context.collegeName} (${context.fieldName})`);
+
+        departmentsData = CAMPUS_DATA[context.collegeId].fields[context.fieldId].departments || [];
+        renderDepartments(departmentsData);
+    } else {
+        container.html('<div class="col-12 text-center text-danger">Error loading data for the selected campus.</div>');
+    }
 
     // Render function
     function renderDepartments(departments) {
@@ -48,6 +62,8 @@ $(document).ready(function () {
     // Search functionality
     searchInput.on('input', function () {
         const searchTerm = $(this).val().toLowerCase();
+        if (!departmentsData) return;
+
         const filtered = departmentsData.filter(dept =>
             dept.name.toLowerCase().includes(searchTerm) ||
             dept.description.toLowerCase().includes(searchTerm)
