@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "Tech Symposium 2026",
+        "date": "2026-03-15",
+        "time": "09:00 AM",
+        "location": "Main Auditorium",
+        "description": "Annual technical fest featuring hackathons, robotics, and coding challenges.",
+        "type": "Academic"
+    },
+    {
+        "id": 2,
+        "title": "Cultural Night",
+        "date": "2026-04-20",
+        "time": "06:00 PM",
+        "location": "Open Air Theatre",
+        "description": "A night of music, dance, and drama performances by students.",
+        "type": "Cultural"
+    },
+    {
+        "id": 3,
+        "title": "Alumni Meet",
+        "date": "2026-05-10",
+        "time": "10:00 AM",
+        "location": "Conference Hall",
+        "description": "Networking event for alumni to reconnect with the campus.",
+        "type": "Social"
+    },
+    {
+        "id": 4,
+        "title": "Sports Day",
+        "date": "2026-02-28",
+        "time": "08:00 AM",
+        "location": "Sports Ground",
+        "description": "Inter-departmental sports competitions.",
+        "type": "Sports"
+    }
+]

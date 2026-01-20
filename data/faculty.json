@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Prof. John Smith",
+        "designation": "Professor",
+        "department": "Computer Science",
+        "email": "john.smith@smartcampus.edu",
+        "image": "https://randomuser.me/api/portraits/men/1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Dr. Sarah Johnson",
+        "designation": "Associate Professor",
+        "department": "Electronics",
+        "email": "sarah.j@smartcampus.edu",
+        "image": "https://randomuser.me/api/portraits/women/2.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Mr. Robert Brown",
+        "designation": "Assistant Professor",
+        "department": "Mechanical",
+        "email": "rbrown@smartcampus.edu",
+        "image": "https://randomuser.me/api/portraits/men/3.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Ms. Emily Davis",
+        "designation": "Lecturer",
+        "department": "IT",
+        "email": "emily.d@smartcampus.edu",
+        "image": "https://randomuser.me/api/portraits/women/4.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Dr. Michael Chen",
+        "designation": "HOD",
+        "department": "Computer Science",
+        "email": "m.chen@smartcampus.edu",
+        "image": "https://randomuser.me/api/portraits/men/5.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Mrs. Linda Wilson",
+        "designation": "Professor",
+        "department": "Business Administration",
+        "email": "l.wilson@smartcampus.edu",
+        "image": "https://randomuser.me/api/portraits/women/6.jpg"
+    }
+]

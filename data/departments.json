@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dep-cs",
+    "name": "Computer Science & Engineering",
+    "head": "Dr. Nitesh Patel",
+    "description": "Leading the way in computing innovation, AI, and software development.",
+    "courses": ["B.Tech CSE", "M.Tech AI", "BCA", "MCA"],
+    "icon": "fa-laptop-code"
+  },
+  {
+    "id": "dep-ece",
+    "name": "Electronics & Communication",
+    "head": "Dr. Heinrich Hertz",
+    "description": "Focusing on embedded systems, VLSI, and communication networks.",
+    "courses": ["B.Tech ECE", "M.Tech VLSI"],
+    "icon": "fa-microchip"
+  },
+  {
+    "id": "dep-mech",
+    "name": "Mechanical Engineering",
+    "head": "Dr. Isaac Newton",
+    "description": "Excellence in robotics, thermodynamics, and manufacturing capabilities.",
+    "courses": ["B.Tech ME", "M.Tech Robotics"],
+    "icon": "fa-cogs"
+  },
+  {
+    "id": "dep-civil",
+    "name": "Civil Engineering",
+    "head": "Dr. M. Visvesvaraya",
+    "description": "Building sustainable infrastructure and smart cities for the future.",
+    "courses": ["B.Tech Civil", "M.Tech Structural"],
+    "icon": "fa-city"
+  },
+  {
+    "id": "dep-ba",
+    "name": "Business Administration",
+    "head": "Dr. Philip Kotler",
+    "description": "Shaping future leaders with modern management theories and practices.",
+    "courses": ["BBA", "MBA"],
+    "icon": "fa-chart-line"
+  }
+]

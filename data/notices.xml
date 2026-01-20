@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notices>
+  <notice id="n1" priority="high">
+    <title>Mid-Semester Exam Schedule</title>
+    <date>2026-02-01</date>
+    <content>The mid-semester examinations for all B.Tech and BCA students will commence from February 15th, 2026. Detailed schedule is available on the notice board.</content>
+  </notice>
+  <notice id="n2" priority="medium">
+    <title>Holiday Announcement</title>
+    <date>2026-01-25</date>
+    <content>The college will remain closed on January 26th on the occasion of Republic Day.</content>
+  </notice>
+  <notice id="n3" priority="low">
+    <title>Library Due Date Extension</title>
+    <date>2026-01-20</date>
+    <content>The due date for book returns has been extended by one week for all final year students.</content>
+  </notice>
+  <notice id="n4" priority="high">
+    <title>Scholarship Application</title>
+    <date>2026-02-05</date>
+    <content>Applications for the Merit Scholarship 2026 are now open. Submit your forms to the accounts office by 20th Feb.</content>
+  </notice>
+</notices>

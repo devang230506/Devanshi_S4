@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "Data Structures Notes",
+        "category": "Lecture Notes",
+        "subject": "DSA",
+        "link": "#",
+        "size": "2.5 MB"
+    },
+    {
+        "id": 2,
+        "title": "Java Programming Lab Manual",
+        "category": "Lab Manual",
+        "subject": "Java",
+        "link": "#",
+        "size": "5.1 MB"
+    },
+    {
+        "id": 3,
+        "title": "Previous Year Question Papers (2025)",
+        "category": "Question Papers",
+        "subject": "All",
+        "link": "#",
+        "size": "10 MB"
+    },
+    {
+        "id": 4,
+        "title": "Web Development Basics e-Book",
+        "category": "E-Books",
+        "subject": "Web Tech",
+        "link": "#",
+        "size": "15 MB"
+    },
+    {
+        "id": 5,
+        "title": "Operating System Internal PDFs",
+        "category": "Lecture Notes",
+        "subject": "OS",
+        "link": "#",
+        "size": "3.2 MB"
+    }
+]
